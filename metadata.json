@@ -1,0 +1,8 @@
+{
+  "name": "Remix منشئ الامتحانات القرآنية",
+  "description": "تطبيق متقدم للمعلمين لإنشاء أوراق اختبارات احترافية بصيغة A4 مع دعم تام للرسم العثماني والآيات القرآنية وتصدير PDF عالي الجودة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
